@@ -16,5 +16,5 @@ group :test do
   gem "rack-test", "~> 2.1"
   # Serves the IAP JWKS from memory so googleauth's real JwkHttpKeySource runs
   # against locally-minted keys instead of www.gstatic.com.
-  gem "webmock", "~> 3.19"
+  gem "webmock", "~> 4.0"
 end
